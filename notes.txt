@@ -1,4 +1,3 @@
 This is my first Git experiment.
 This line was added in feature-update branch.
-
-
+This line was added in bug-fix branch.
